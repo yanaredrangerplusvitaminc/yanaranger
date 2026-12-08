@@ -1,117 +1,119 @@
 {
- "v": 5,
- "createdOnFiles": {
-  "v": 1,
-  "at": "2026-12-08T20:31:06Z"
- },
- "lists": "css",
- "format": {
-  "v": 1,
-  "shared": [
-   "project/deck.css"
-  ]
- },
- "title": "Industrial AI Revenue Forum | Master V2 – Complete Assembly",
- "order": [
-  "welcome",
-  "sari-intro",
-  "sari-money",
-  "sari-fork",
-  "sari-morning",
-  "sari-programme",
-  "sari-questions",
-  "teleb-intro",
-  "salman-intro",
-  "sal-01",
-  "sal-02",
-  "sal-03",
-  "sal-04",
-  "sal-05",
-  "sal-06",
-  "sal-07",
-  "sal-08",
-  "sal-09",
-  "sal-10",
-  "sal-11",
-  "sal-12",
-  "sal-13",
-  "sal-14",
-  "sal-15",
-  "sal-16",
-  "ibraheem-intro",
-  "ib-ambition",
-  "ib-mindset",
-  "ib-paths",
-  "ib-teach",
-  "ib-takeaways",
-  "ib-close",
-  "ws1",
-  "break",
-  "ws2",
-  "ws2-prompts",
-  "ws3",
-  "s3-money",
-  "s3-design",
-  "s3-revops",
-  "s3-choose",
-  "ws3-revisit",
-  "sari-closing",
-  "close",
-  "sal-17",
-  "sal-18"
- ],
- "cover": "welcome",
- "sections": {
-  "a": {
-   "description": "Arrival and welcome",
-   "start": "welcome"
+  "v": 5,
+  "attachments": {},
+  "cover": "welcome",
+  "createdOnFiles": {
+    "at": "2026-12-08T20:31:06Z",
+    "v": 1
   },
-  "b": {
-   "description": "Sari: opening, programme and three questions",
-   "start": "sari-intro"
+  "designSystems": [],
+  "faces": {
+    "inter": {
+      "family": "Inter",
+      "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    },
+    "inter-tight": {
+      "family": "Inter Tight",
+      "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap"
+    }
   },
-  "c": {
-   "description": "Mohammed Teleb (modular: skip if absent)",
-   "start": "teleb-intro"
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
   },
-  "d": {
-   "description": "Muhammad Salman: the operator’s perspective",
-   "start": "salman-intro"
+  "lists": "css",
+  "order": [
+    "welcome",
+    "sari-intro",
+    "sari-money",
+    "sari-fork",
+    "sari-morning",
+    "sari-programme",
+    "sari-questions",
+    "teleb-intro",
+    "salman-intro",
+    "sal-01",
+    "sal-02",
+    "sal-03",
+    "sal-04",
+    "sal-05",
+    "sal-07",
+    "sal-08",
+    "sal-10",
+    "sal-11",
+    "sal-13",
+    "sal-14",
+    "sal-15",
+    "sal-16",
+    "sal-17",
+    "sal-18",
+    "ibraheem-intro",
+    "ib-ambition",
+    "ib-mindset",
+    "ib-paths",
+    "ib-paths2a",
+    "ib-paths2b",
+    "ib-teach",
+    "ib-takeaways",
+    "ib-close",
+    "ws1",
+    "break",
+    "ws2",
+    "ws2-prompts",
+    "ws3",
+    "s3-money",
+    "s3-design",
+    "s3-revops",
+    "s3-choose",
+    "ws3-revisit",
+    "sari-closing",
+    "close"
+  ],
+  "sections": {
+    "a": {
+      "description": "Arrival and welcome",
+      "start": "welcome"
+    },
+    "b": {
+      "description": "Sari: opening, programme and three questions",
+      "start": "sari-intro"
+    },
+    "c": {
+      "description": "Mohammed Teleb (modular: skip if absent)",
+      "start": "teleb-intro"
+    },
+    "d": {
+      "description": "Muhammad Salman: the operator’s perspective",
+      "start": "salman-intro"
+    },
+    "e": {
+      "description": "Ibraheem Barbahan: from vision to practice",
+      "start": "ibraheem-intro"
+    },
+    "f": {
+      "description": "Session 1 and break",
+      "start": "ws1"
+    },
+    "g": {
+      "description": "Session 2: supply chain hand-offs",
+      "start": "ws2"
+    },
+    "h": {
+      "description": "Session 3: the future of techno-commercial AI",
+      "start": "ws3"
+    },
+    "i": {
+      "description": "Close",
+      "start": "sari-closing"
+    },
+    "j": {
+      "before": null,
+      "description": "Appendix: Salman backup slides",
+      "seq": 0,
+      "start": null
+    }
   },
-  "e": {
-   "description": "Ibraheem Barbahan: from vision to practice",
-   "start": "ibraheem-intro"
-  },
-  "f": {
-   "description": "Session 1 and break",
-   "start": "ws1"
-  },
-  "g": {
-   "description": "Session 2: supply chain hand-offs",
-   "start": "ws2"
-  },
-  "h": {
-   "description": "Session 3: the future of techno-commercial AI",
-   "start": "ws3"
-  },
-  "i": {
-   "description": "Close",
-   "start": "sari-closing"
-  },
-  "j": {
-   "description": "Appendix: Salman backup slides",
-   "start": "sal-17"
-  }
- },
- "faces": {
-  "inter-tight": {
-   "family": "Inter Tight",
-   "href": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&display=swap"
-  },
-  "inter": {
-   "family": "Inter",
-   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
-  }
- },
- "designSystems": []
+  "title": "Industrial AI Revenue Forum | Master V2 – Complete Assembly"
 }
