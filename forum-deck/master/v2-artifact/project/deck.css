@@ -388,3 +388,25 @@ section > *:nth-child(6) { animation-delay: 380ms; }
 section > *:nth-child(7) { animation-delay: 440ms; }
 section > *:nth-child(8) { animation-delay: 480ms; }
 section > *:nth-child(9) { animation-delay: 520ms; }
+
+/* Ibraheem: turning ambition into delivery (ib-ambition) */
+.amb-row { display: flex; flex-direction: row; align-items: stretch; margin-top: 8px; }
+.amb-card { display: flex; flex-direction: column; width: 700px; box-sizing: border-box; padding: 40px 44px; border: 2px solid var(--rules); border-radius: 24px; background: rgba(255, 255, 255, 0.04); }
+.amb-card.on { border: 2px solid var(--lime); background: var(--panel); box-shadow: 0 0 60px rgba(227, 255, 48, 0.12); }
+.amb-lab { font-size: 24px; font-weight: 600; letter-spacing: 5px; color: var(--mute); margin-bottom: 16px; }
+.amb-t { font-family: var(--display); font-weight: 300; font-size: 48px; line-height: 1.15; color: var(--ink); }
+.amb-arr { width: 264px; height: 48px; align-self: center; }
+.amb-q { font-family: var(--display); font-weight: 300; font-size: 60px; line-height: 1.15; color: var(--ink); border-left: 6px solid var(--lime); padding-left: 40px; margin-top: 72px; }
+
+/* Ibraheem: mindset speech bubble (ib-mindset) */
+.bubrow { display: flex; flex-direction: row; }
+.bub { display: flex; flex-direction: row; background: #141838; border: 3px solid #E3FF30; border-radius: 40px; padding: 28px 52px; box-shadow: 0 0 70px rgba(227, 255, 48, 0.14); }
+.bubq { font-family: var(--display); font-weight: 300; font-size: 86px; line-height: 1.05; letter-spacing: -2.5px; color: var(--ink); white-space: nowrap; }
+.bubtail { display: flex; flex-direction: row; align-items: flex-start; gap: 28px; margin-top: -3px; padding-left: 80px; }
+.bubt { width: 72px; height: 48px; }
+.bubtail .yest { margin-top: 18px; }
+
+/* Ibraheem: lessons as cards (ib-teach) */
+.in.tcard { width: 536px; box-sizing: border-box; background: var(--panel); border: 2px solid var(--rules); border-radius: 20px; padding: 36px 40px 40px; }
+.inh.pq { margin-top: 20px; }
+.ind.eg { border-left: 4px solid var(--lime); padding-left: 20px; }
