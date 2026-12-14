@@ -27,6 +27,7 @@ New fields sit beside the legacy fields. Legacy fields (`lane`, `status`, `next`
 | `crm_owner` | string | Monaco record owner. |
 | `touch_owner` | string | Who makes the next touch. Can differ from `crm_owner`. |
 | `deals` | [{crm, id, name, url, stage, stage_key, owner, note}] | Linked commercial threads under this account. |
+| `threads` | [{name, owner, note}] | Separate commercial threads with no CRM deal of their own (e.g. two buyer contacts at one account). Shown under Linked deals. |
 | `source_tags` | [Forum, ADIPEC, WETEX] | How the account came in. Filterable. |
 | `rel_tags` | [Forum Contributor, Partner] | Relationship, independent of commercial stage. |
 | `contributor_note` | string | Why the contributor tag applies. |
@@ -37,8 +38,8 @@ New fields sit beside the legacy fields. Legacy fields (`lane`, `status`, `next`
 | `discrepancy` | string | Shown as "Check:". Board and CRM disagree, or a fact is unresolved. |
 | `review_flag` | string | Not reconciled on 14 Dec. Row stays in its lane, labelled Needs review, and stays out of the queue. |
 | `merged_into` | doc id | Duplicate account. Hidden from every view. |
-| `collab` | string | Internal collaborator on the account. Not a buyer. |
-| `display_name`, `phone` | string | Optional. |
+| `collab` | string | Internal Collaborator on the account. Not a buyer, never on a buyer call list or in forecast. |
+| `display_name`, `phone` | string | Optional. `phone` is "Name: number, source"; the number shows in the call queue for buyer touches. |
 | `reconciled` | date | Date the row was verified against sources. |
 | `schema`, `updatedAt` | string | Version marker and last write. |
 
