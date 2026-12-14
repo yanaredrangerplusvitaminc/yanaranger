@@ -1,6 +1,6 @@
 # EMEA Account Momentum: technical document
 
-Board: https://claude.ai/artifact/Tg6SGAYNzMe5RRfr5KXAig (page version 36, 14 Dec 2026)
+Board: https://claude.ai/artifact/Tg6SGAYNzMe5RRfr5KXAig (page version 39, 14 Dec 2026)
 Owner: Yana. This file holds schema and process only. Account data lives in the board's database, not in git.
 
 ## 1. What the page is
@@ -41,7 +41,26 @@ New fields sit beside the legacy fields. Legacy fields (`lane`, `status`, `next`
 | `collab` | string | Internal Collaborator on the account. Not a buyer, never on a buyer call list or in forecast. |
 | `display_name`, `phone` | string | Optional. `phone` is "Name: number, source"; the number shows in the call queue for buyer touches. |
 | `reconciled` | date | Date the row was verified against sources. |
+| `next_action_superseded` | object | The previous `next_action`, kept when a reconciliation replaced it. |
+| `next_action_lapsed` | object | The plan that lapsed when a cold lead moved to the January round. Shown for context only. |
+| `checked_note` | string | Result of a source check with no new evidence (formerly written to `review_flag`). Informational; does not hide the row. |
+| `audited` | date | Date of the deal audit that cleared stale dates and flags. |
 | `schema`, `updatedAt` | string | Version marker and last write. |
+
+## 2b. Forum guest schema (`event/<id>`)
+
+One row per person invited to the 9 Dec forum, whether or not they replied or came.
+
+| Field | Type | Meaning |
+|---|---|---|
+| `status` | Attended, Confirmed, did not attend, Replied: interested, Replied: next time, Invited, no reply, Declined, Invite bounced, Internal / host | The dropdown on the Forum tab. Legacy values map on read (Cannot attend to Replied: next time, Interested/Tentative to Replied: interested). |
+| `invited_by` | Yana, Sari, Via Teleb, Via contact | Who sent the invitation. `invited_note` keeps the full wording. |
+| `channel_type` | Email, LinkedIn, Phone, Via contact, Not recorded | How it was sent. `channel_detail` keeps the full wording. |
+| `invited_at`, `replied_at` | date | When the invite went and when the person answered. |
+| `reply` | string | What they said, in short. |
+| `priority` | High, Medium, Low, None | Follow-up priority. Default from status: Attended and interested High, confirmed-absent and next time Medium, no reply Low, declined/bounced/internal None. |
+| `sources` | [string] | Gmail thread, Confluence page, Granola note or Slack message behind the row. |
+| `name`, `title`, `company`, `email`, `owner`, `next`, `notes` | string | Person and follow-up. |
 
 ## 3. Display rules
 
@@ -103,5 +122,13 @@ Constraints: Monaco and HubSpot stay read-only from this process. No buyer outre
 - 43 rows marked reconciled on 14 Dec; 93 rows carry `review_flag` (92 not closed, the rail count); 1 merged.
 - Monaco opportunities with no board card were left unmapped and listed for review.
 - Page verified on 14 Dec against a local copy of the live data in Chromium: lanes and counts, stage and owner filters, parked grouping, queue split, table view and click-through, Forum and Sari tabs, phone width without horizontal scroll, no console errors.
+
+## 9. 14 Dec evening update
+
+Supersedes the counts in section 8 (kept for history).
+
+- Deal audit: no account has a past `next_action.date`, `due` or `park.review`, and no `review_flag` remains. 43 cold leads with a lapsed plan carry a January round (week of 11 Jan, 14 Dec decision) and keep the old plan in `next_action_lapsed`. Closed rows carry no open action.
+- Forum: 199 guest rows (52 updated, 147 added) from Gmail, Confluence plan and recap, Granola, Slack and the check-in sheet. 17 attended, 12 confirmed but absent, 7 interested, 5 next time, 141 no reply, 13 declined, 2 bounced, 2 internal.
+- Page version 39: Forum tab with status, priority, invited-by and channel filters. Verified in Chromium against a local copy of the live data; no console errors.
 
 Superseded: the earlier lane board (lanes by board status with an Overdue lane and a "Who" bar) was replaced on 14 Dec by this stage board. Its version remains in the artifact history.
