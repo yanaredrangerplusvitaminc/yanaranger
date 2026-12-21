@@ -1,0 +1,6 @@
+status,company,reason,source
+Excluded,Hamriyah Steel (now Asas Steel),Reported US sanctions exposure via Metalloinvest ownership,chemanalyst.com
+Excluded,"Gold refiners and traders (e.g. Emirates Gold, Kaloti); Primera Group; IRH Global Trading",Traders or refiners without operating mining assets,brief scope
+Excluded,Emiral Resources; Fujairah Holding,"Minority stakes in Asante Gold, no operating control",mining.com
+Excluded,AtkinsRéalis; Jacobs; Fluor; FLSmidth; Ausenco,No current UAE mining or metals decision centre found (Middle East base is Saudi Arabia or work is non-mining),research notes
+"Out of scope, adjacent",Ma'aden; Manara Minerals (Saudi Arabia),"Not UAE, but the regional mining decision centre is shifting to Riyadh",research notes
